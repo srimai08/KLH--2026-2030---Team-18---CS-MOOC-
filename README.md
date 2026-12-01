@@ -1,1 +1,1 @@
-# KLH--2026-2030---Team-18---CS-MOOC-
+# KLH-<2026-2030>-<Team18>-<CS MOOC>
